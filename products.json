@@ -1,0 +1,10 @@
+{
+    "sandwiches": [
+        {
+            "photo": "img/arepa.png",
+            "name": "Arepa",
+            "price": 3.99
+            
+        }
+    ]
+}
