@@ -2,7 +2,7 @@ var products = [
         {
         "photo": "img/arepa.png",
         "name": "Arepa",
-        "price": 5.00,
+        "price": 6.00,
         "active": false,
         "quantity": 1
         },
